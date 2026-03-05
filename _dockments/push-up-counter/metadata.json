@@ -1,0 +1,7 @@
+{
+  "name": "Push-up Counter",
+  "description": "Counts push-ups using the device camera and redirects when 10 push-ups are completed.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
